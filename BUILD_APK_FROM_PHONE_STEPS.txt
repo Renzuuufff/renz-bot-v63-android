@@ -1,0 +1,27 @@
+RENZ Bot v63 - Build APK from phone using GitHub Actions
+
+Why this is included:
+- This environment cannot compile the APK directly because Android SDK / Gradle build tools are not installed here.
+- This package includes a GitHub Actions workflow that builds the APK online.
+- You can do these steps from your phone browser.
+
+Steps:
+1. Open github.com in Chrome and sign in.
+2. Create a new repository, for example: renz-bot-v63-android.
+3. Upload all files/folders from this package to the repository.
+   Important: upload the contents inside this folder, not only the ZIP.
+4. Go to the repository's Actions tab.
+5. Open workflow: Build RENZ Bot APK.
+6. Tap Run workflow.
+7. Wait until it finishes.
+8. Open the completed workflow run.
+9. Scroll to Artifacts.
+10. Download RENZ-Bot-v63-APK.
+11. Extract the downloaded artifact ZIP on your phone.
+12. Install RENZ-Bot-v63-debug.apk.
+
+If Android blocks installation:
+- Settings > Security / Privacy > Install unknown apps
+- Allow Chrome or your file manager to install APKs.
+
+This APK is a debug APK for testing and paper trading only.
